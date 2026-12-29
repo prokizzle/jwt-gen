@@ -7,7 +7,7 @@ Gem::Specification.new do |spec|
   spec.name          = "jwt-gen"
   spec.version       = JwtGen::VERSION
   spec.authors       = ["Nick Prokesch"]
-  spec.email         = ["nprokesch@gmail.com"]
+  spec.email         = ["nick@prokes.ch"]
 
   spec.summary       = %q{Generates a JWT Token}
   spec.homepage      = "TODO: Put your gem's website or public repo URL here."
